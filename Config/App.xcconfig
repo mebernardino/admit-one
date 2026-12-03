@@ -1,0 +1,9 @@
+// Build settings shared by the app's Debug and Release configurations.
+// API keys live in Secrets.xcconfig, which git ignores. To create it, copy
+// Secrets.example.xcconfig to Secrets.xcconfig and fill in your own values.
+
+SPOTIFY_CLIENT_ID =
+TICKETMASTER_API_KEY =
+SETLISTFM_API_KEY =
+
+#include? "Secrets.xcconfig"

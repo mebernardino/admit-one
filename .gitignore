@@ -1,0 +1,22 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+node_modules/
+dist/
+.env
+xcuserdata/
+DerivedData/
+__pycache__/
+.venv/
+
+# Local secrets (API keys); copy Config/Secrets.example.xcconfig to create it
+Config/Secrets.xcconfig
+
+# Claude Code session transcripts
+.claude-sessions/
